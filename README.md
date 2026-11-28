@@ -4,6 +4,8 @@
 
 Insight Folder Icon makes it easy to personalize folders and local drives through a simple, user-friendly interface.
 
+[Official Product Page (English)](https://software.insight-ye.com/software/insight-folder-change) · [صفحة البرنامج الرسمية (بالعربية)](https://software.insight-ye.com/ar/software/insight-folder-change)
+
 ## Download
 
 **[⬇ Download Insight Folder Icon v1.13 for Windows](https://github.com/alarifi/Insight-Folder-Icon/releases/download/v1.13/Insight-Folder-Icon-v1.13-Windows.zip)**
